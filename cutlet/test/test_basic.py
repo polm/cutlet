@@ -119,6 +119,10 @@ SENTENCES = [
     (".big,bad bog", ".big,bad bog"),
     # ぢ romanizes as "ji" in Hepburn, like じ (yotsugana)
     ("はなぢ", "Hanaji"),
+    # う / い followed by a small vowel
+    ("ウィキペディア", "Wikipedia"),
+    ("ウォン", "Won"),
+    ("イェール大学", "Yeeru daigaku"),
     # https://dailyportalz.jp/kiji/180730203548
     ("ターャジス", "Tayajisu"),
     # https://ja.wikipedia.org/wiki/%E3%83%90%E3%83%A4%E3%83%AA%E3%83%BC%E3%82%B9

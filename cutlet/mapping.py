@@ -140,6 +140,11 @@ HEPBURN = {
     "ちゃ": "cha",
     "ちゅ": "chu",
     "ちょ": "cho",
+    # う / い with a small vowel, used for foreign sounds
+    "うぃ": "wi",
+    "うぇ": "we",
+    "うぉ": "wo",
+    "いぇ": "ye",
     # symbols
     "ー": "-",  # 長音符, only used when repeated
     "。": ".",
